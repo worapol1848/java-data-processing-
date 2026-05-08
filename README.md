@@ -1,19 +1,16 @@
-This project was developed by me and my partner during our fourth year at Kasetsart University.
-It is built using Java with the Spring Boot framework and managed with Maven.
+# Java Data Processing Project
 
-Java 17
-Spring Boot 3.5.4
-Thymeleaf (for dynamic HTML rendering)
-PostgreSQL (as the relational database)
-Maven (for build and dependency management)
-REST APIs for external data sources
+โปรเจกต์การประมวลผลข้อมูลด้วยภาษา Java โดยมีการวิเคราะห์ข้อมูลจากไฟล์ CSV และการจัดการโครงสร้างข้อมูลที่ซับซ้อน
 
-โครงการนี้พัฒนาโดยผมและเพื่อนร่วมทีมในช่วงปี 4 ขณะศึกษาอยู่ที่มหาวิทยาลัยเกษตรศาสตร์
-เราพัฒนาโดยใช้ภาษา Java โดยใช้ Spring Boot Framework และจัดการโปรเจกต์ด้วย Maven
+## รายละเอียดโปรเจกต์
+เน้นการอ่านและประมวลผลข้อมูลเชิงสถิติ (เช่น ข้อมูลเศรษฐกิจจากไฟล์ CSV) โดยใช้ Maven ในการจัดการ dependencies และโครงสร้างของโปรเจกต์
 
-Java 17
-Spring Boot 3.5.4
-Thymeleaf (สำหรับแสดงผล HTML แบบไดนามิก)
-PostgreSQL (ฐานข้อมูลเชิงสัมพันธ์)
-Maven (สำหรับจัดการ dependencies และ build)
-การเชื่อมต่อ REST APIs สำหรับดึงข้อมูลจากแหล่งภายนอก
+## เทคโนโลยีที่ใช้
+- **Language:** Java
+- **Build Tool:** Maven (pom.xml)
+- **Data Format:** CSV
+
+## การติดตั้ง
+1. Clone Repository
+2. Import โปรเจกต์เข้าสู่ IntelliJ IDEA ในฐานะ Maven Project
+3. รอการดาวน์โหลด dependencies และรันโปรแกรมผ่านคลาสหลักในโฟลเดอร์ `main`
